@@ -1,0 +1,79 @@
+
+.card.custom-card {
+  max-width: 600px;        
+  margin: 3rem auto;      
+  border: 1px solid #e2d9f3;
+  border-radius: 14px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f8f5ff 0%, #eef2ff 100%);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.card-header.custom-header {
+  background-color: rgba(111, 66, 193, 0.08);
+  color: #5a2fc2;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #e2d9f3;
+  padding: 0.75rem 1.25rem;
+}
+
+.custom-card .card-body {
+  padding: 2rem 1.5rem;
+}
+
+
+.custom-card .card-title {
+  color: #1e1b4b;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+
+.custom-card .card-text {
+  color: #4b5563;
+  font-size: 1.05rem;
+  margin-bottom: 1.25rem;
+}
+
+
+.custom-card .card-body .btn.btn-primary {
+  background-color: #6f42c1;
+  border-color: #6f42c1;
+  color: #ffffff;
+  padding: 0.55rem 1.35rem;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.custom-navbar{
+  background-color: blueviolet;
+}
+
+.product-page {
+  min-height: 100vh;
+  background-color: #f5f8fc;
+}
+
+.product-card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-icon {
+  font-size: 45px;
+}
+
+.card-title {
+  color: #555;
+  font-weight: 600;
+}
